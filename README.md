@@ -6,8 +6,7 @@
 
 ![image_alt](https://github.com/DearMeii/Dearmeii/blob/main/blinkiesCafe-gZ.gif?raw=true)
 
- ##### [ꜱᴛʀᴀᴡ](https://dearmei11.straw.page) ⚚ [ᴀᴛᴀ](https://dearmeii.atabook.org/) ⚚ [ɪɴꜱᴛᴀ](https://www.instagram.com/dearmeii1/) ⚚ [ɪɴꜰᴏ-ʙʏɪ](https://fluffle.cc/dearmeii) ⚚ [tree](https://colormytree.me/2026/01M8KRFTGMZP357WNAV1423ABD)
-
+ ##### [ꜱᴛʀᴀᴡ](https://dearmei11.straw.page) ⚚ [ᴀᴛᴀ](https://dearmeii.atabook.org/) ⚚ [ɪɴꜱᴛᴀ](https://www.instagram.com/dearmeii1/) ⚚ [ɪɴꜰᴏ-ʙʏɪ](https://fluffle.cc/dearmeii) 
 <div align="center"> 
 
 ##### ᴛɪʀᴇᴅ 𝟤𝟦/𝟩, ᴘʟᴇᴀꜱᴇ ʙᴇᴀʀ ᴡɪᴛʜ ᴍᴇ.
